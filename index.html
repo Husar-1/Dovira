@@ -189,7 +189,7 @@ const CUSTOM_USERS=[
 ];
 const customUser=(c,i)=>{const u={...mk(2000+i,hash(c.email)),id:'x'+i,role:'citizen',status:'verified',flags:[],...c};if(ageOf(u)<18)u.docs=(u.docs||startDocs(u)).filter(k=>eligible(u,k,[]).ok);return u};
 const DEMO_ID='demo-user',DEMO_EMAIL='tingaev@demo.ua',DEMO_PHOTO='./images/tingaev.jpg',ADMIN_PHOTO='./images/admin.jpg';
-const demoUser=()=>({...mk(2002,hash('demo-tingaev')),id:DEMO_ID,name:'Олександр',surname:'Тінгаєв',email:DEMO_EMAIL,pass:'demo1234',role:'citizen',sex:'m',dob:'1995-05-20',city:'Київ',photo:DEMO_PHOTO,status:'verified',flags:[],docs:['id','tax','dl','veh','zp','mil','med']});
+const demoUser=()=>({...mk(2002,hash('demo-tingaev')),id:DEMO_ID,name:'Олександр',surname:'Тінгаєв',email:DEMO_EMAIL,pass:'demo1234',role:'citizen',sex:'m',dob:'1995-05-20',city:'Одеса',photo:DEMO_PHOTO,status:'verified',flags:[],docs:['id','tax','dl','veh','zp','mil','med']});
 const ADMIN={...mk(5000),id:'admin',photo:ADMIN_PHOTO,name:'Stanislav',surname:'Andrievskiy',dob:'1985-01-01',email:'admin@demo.ua',pass:'admin1234',role:'admin',status:'verified',flags:[]};
 
 /* ============ DatabaseAdapter (interface): every UI call goes through these methods ============
